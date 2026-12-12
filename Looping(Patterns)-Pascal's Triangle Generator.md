@@ -43,7 +43,7 @@ for i in range(n):
     print()
 
 ## Sample Output
-Enter the number of rows: 5
+
 
 <img width="287" height="172" alt="image" src="https://github.com/user-attachments/assets/6498ca12-fdb0-444b-8d24-82bbb049509f" />
 
