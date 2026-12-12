@@ -45,14 +45,7 @@ for i in range(n):
 ## Sample Output
 Enter the number of rows: 5
 
-     1
-    
-     1 1
-   
-   1 2 1
-  
-   1 3 3 1
- 
-   1 4 6 4 1
+<img width="287" height="172" alt="image" src="https://github.com/user-attachments/assets/6498ca12-fdb0-444b-8d24-82bbb049509f" />
+
 ## Result
 Thus, the Python program to generate Pascal's Triangle based on the number of rows entered by the user was executed successfully.
